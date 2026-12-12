@@ -1,36 +1,46 @@
-# Hey, I'm Ephemeral
+# Hey, I'm Ephemeral.
 
-**ML Engineer | CyberSecurity**
+**ML Engineer · Cybersecurity Researcher**
 
-I'm a self-taught engineer passionate about Machine Learning, cybersecurity, and building things that actually work.
+Self-taught engineer passionate about machine learning, cybersecurity, and software engineering.
 
-Most of my learning comes from hands-on experience, experimenting with new technologies, breaking things, and figuring out how to make them better.
+I enjoy building things, experimenting with new technologies, and understanding how systems work under the hood.
 
-## 🛠️ Tech Stack
+---
+
+### About
+
+- Focused on Machine Learning and Deep Learning.
+- Exploring Neural Networks and AI.
+- Interested in Cybersecurity and Security Research.
+- Learning through practical projects and experimentation.
+- Always curious about new technologies.
+
+### Tech Stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) 
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=3178C6)
+![Rust](https://img.shields.io/badge/Rust-181818?style=flat-square&logo=rust&logoColor=white)
 
-**Other**
+**Tools & Technologies**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-181818?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![VS Code](https://img.shields.io/badge/VS_Code-181818?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
 
-
-## 🎯 Interests
+### Interests
 
 - Machine Learning & Deep Learning
-- Neural Networks and AI
+- Neural Networks & Artificial Intelligence
 - Cybersecurity & Security Research
 - Software Engineering
 
-## 💡 A Bit About Me
+### Current Focus
 
-- Self-taught — always learning, building, and experimenting. 
-- I prefer practical experience over just theory. 
-- Interested in understanding how things work under the hood. 
-- Always exploring new tools, ideas, and technologies. 
-- Dream to teach everyone my favourite thing — programming. 
+\`\`\`text
+> Learning
+> Building
+> Experimenting
+> Improving
+\`\`\`
