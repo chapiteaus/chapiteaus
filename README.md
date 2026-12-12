@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" />
+</p>
 <h1 align="center">Hi, I'm Ephemeral.</h1>
 
 <p align="center">
