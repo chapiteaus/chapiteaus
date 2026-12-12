@@ -75,8 +75,3 @@ I enjoy building things, experimenting with new technologies, and understanding 
 > Exploring new technologies
 ```
 
----
-
-<p align="center">
-  <sub>Always learning. Always building.</sub>
-</p>
