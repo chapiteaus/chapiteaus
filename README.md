@@ -38,7 +38,7 @@ I enjoy building things, experimenting with new technologies, and understanding 
 
 ### Current Focus
 
-\`\`\`text
+\`\`\`
 > Learning
 > Building
 > Experimenting
